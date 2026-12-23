@@ -6,8 +6,9 @@
 <title>Markaza · Shop electronics, mobiles & more in Egypt</title>
 <meta name="description" content="Markaza: mobiles, laptops, audio, gaming and home appliances. Fast delivery all over Egypt, cash on delivery, easy returns.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"></noscript>
+<link rel="stylesheet" href="assets/css/style.css?v=20261223">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -41,7 +42,7 @@
     <button class="ibtn burger" id="burger" aria-label="Menu"><svg class="ic"><use href="#i-menu"/></svg></button>
     <a href="#top" class="logo"><span class="lg-b"><svg class="ic"><use href="#i-bag"/></svg></span><span><b>Markaza</b><small>Everything You Need</small></span></a>
     <form class="search" id="search" role="search"><input id="q" type="search" placeholder="What are you looking for?" aria-label="Search" autocomplete="off"><button aria-label="Search"><svg class="ic"><use href="#i-search"/></svg></button><div class="sugg" id="sugg" hidden></div></form>
-    <button class="deliver" id="deliverBtn"><svg class="ic"><use href="#i-pin"/></svg><span><small>Deliver to</small><b id="govLbl">Cairo</b></span></button>
+    <button class="deliver" id="deliverBtn" aria-label="Choose delivery city"><svg class="ic"><use href="#i-pin"/></svg><span><small>Deliver to</small><b id="govLbl">Cairo</b></span></button>
     <button class="hbtn hide-m" data-open="orders"><svg class="ic"><use href="#i-user"/></svg><span>Account</span></button>
     <button class="hbtn" data-open="wish"><svg class="ic"><use href="#i-heart"/></svg><span class="hide-m">Wishlist</span><i class="badge" id="wishBadge">0</i></button>
     <button class="hbtn" data-open="cart"><svg class="ic"><use href="#i-cart"/></svg><span class="hide-m">Cart</span><i class="badge" id="cartBadge">0</i></button>
@@ -98,9 +99,9 @@
 <footer class="ft">
   <div class="wrap ft-in">
     <div><a href="#top" class="logo"><span class="lg-b"><svg class="ic"><use href="#i-bag"/></svg></span><span><b>Markaza</b><small>Everything You Need</small></span></a><p>Your one-stop shop for electronics, mobiles and home essentials. Fast, reliable delivery across Egypt.</p></div>
-    <div><h4>Quick links</h4><a href="#">About us</a><a href="#">Sell on Markaza</a><button data-open="orders">Track order</button><a href="#">Careers</a></div>
-    <div><h4>Customer service</h4><a href="#">Returns &amp; refunds</a><a href="#">Shipping information</a><a href="#">Warranty</a><a href="#">Terms &amp; privacy</a></div>
-    <div><h4>Payment options</h4><div class="pays-f"><span>Cash on delivery</span><span>Visa</span><span>Mastercard</span><span>Meeza</span><span>valU</span><span>Instapay</span></div><p class="sm">0% installments up to 12 months with selected banks.</p></div>
+    <div><h4 role="heading" aria-level="2">Quick links</h4><a href="#">About us</a><a href="#">Sell on Markaza</a><button data-open="orders">Track order</button><a href="#">Careers</a></div>
+    <div><h4 role="heading" aria-level="2">Customer service</h4><a href="#">Returns &amp; refunds</a><a href="#">Shipping information</a><a href="#">Warranty</a><a href="#">Terms &amp; privacy</a></div>
+    <div><h4 role="heading" aria-level="2">Payment options</h4><div class="pays-f"><span>Cash on delivery</span><span>Visa</span><span>Mastercard</span><span>Meeza</span><span>valU</span><span>Instapay</span></div><p class="sm">0% installments up to 12 months with selected banks.</p></div>
   </div>
   <div class="wrap ft-bot"><span>© <span id="yr"></span> Markaza. All rights reserved. Demo store.</span><span>Made with ♥ in Egypt</span></div>
 </footer>
@@ -111,6 +112,7 @@
 <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Panel"></aside>
 <div class="toast" id="toast" role="status"></div>
 <script src="assets/js/data.js?v=8"></script>
-<script src="assets/js/app.js?v=8"></script>
+<script src="assets/js/app.js?v=20261223"></script>
+<script>document.querySelectorAll('#drawer,#kzCart,#kzMenu').forEach(d=>{const f=()=>{d.inert=d.getAttribute('aria-hidden')==='true'};f();new MutationObserver(f).observe(d,{attributes:true,attributeFilter:['aria-hidden']})});</script>
 </body>
 </html>
