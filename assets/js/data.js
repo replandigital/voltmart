@@ -1,4 +1,4 @@
-/* Markaza demo store. Prices in EGP (Egyptian market, Dec 2026). Photos: Unsplash. Brand names are text only. */
+/* VoltMart demo store. Prices in EGP (Egyptian market, Dec 2026). Photos: Unsplash. Brand names are text only. */
 window.MK = {
   freeShipOver: 499, ship: 45, codFee: 15,
   govs: ['Cairo', 'Giza', 'Alexandria', 'Qalyubia', 'Sharqia', 'Dakahlia', 'Gharbia', 'Monufia', 'Beheira', 'Kafr El Sheikh', 'Damietta', 'Port Said', 'Ismailia', 'Suez', 'Faiyum', 'Beni Suef', 'Minya', 'Asyut', 'Sohag', 'Qena', 'Luxor', 'Aswan', 'Red Sea', 'South Sinai', 'Matrouh'],
@@ -10,6 +10,7 @@ window.MK = {
   brands: ['Apple', 'Samsung', 'Xiaomi', 'Sony', 'LG', 'Lenovo', 'ASUS', 'HP', 'JBL', 'Anker', 'Philips', 'Nintendo'],
   /* id, cat, brand, name, price, old, image (Amazon image id), rating, reviews, flags, specs. Prices from Amazon.eg, Dec 2026. */
   items: [
+    ['ip18pm', 'mobiles', 'Apple', 'Apple iPhone 18 Pro Max 256GB · Burgundy', 111999, 0, 'https://www.apple.com/newsroom/images/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/geo/Apple-iPhone-18-Pro-2up-Geo-260909_inline.jpg.large.jpg', 4.8, 12, 'best express', ['6.9" display', 'A20 Pro chip', '48MP Fusion main camera with variable aperture', 'Up to 43 hours video playback']],
     ['ip17pm', 'mobiles', 'Apple', 'Apple iPhone 17 Pro Max 256GB · Cosmic Orange', 89900, 107700, '61yXZ6sG6GL', 4.7, 1840, 'deal best express', ['6.9" Super Retina XDR, ProMotion 120Hz', 'A19 Pro chip', '48MP Pro Fusion camera system, 8× optical-quality zoom', '2-year official warranty']],
     ['ip17', 'mobiles', 'Apple', 'Apple iPhone 17 256GB · Black', 76027, 0, '61yFTls2naL', 4.7, 1210, 'best express', ['6.3" ProMotion display 120Hz', 'A19 chip', '48MP Dual Fusion camera', '18MP Center Stage front camera']],
     ['s25u', 'mobiles', 'Samsung', 'Samsung Galaxy S25 Ultra 5G 256GB 12GB RAM · Titanium Black', 80990, 85225, '61uBI7QD6mL', 4.3, 960, 'deal best express', ['6.9" QHD+ Dynamic AMOLED 2X', 'Snapdragon 8 Elite for Galaxy', '200MP main camera', 'Built-in S Pen, Galaxy AI']],

@@ -1,9 +1,9 @@
-/* Markaza demo store. 3D hero phone, search, listings, product page, cart, checkout (cash on delivery only). Nothing leaves the browser. */
+/* VoltMart demo store. 3D hero phone, search, listings, product page, cart, checkout (cash on delivery only). Nothing leaves the browser. */
 {
 const D = window.MK;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-const IMG = (id, w = 500) => `https://m.media-amazon.com/images/I/${id}._AC_SL${w >= 600 ? 1000 : 500}_.jpg`;
+const IMG = (id, w = 500) => id.startsWith('http') ? id : `https://m.media-amazon.com/images/I/${id}._AC_SL${w >= 600 ? 1000 : 500}_.jpg`;
 const egp = n => 'EGP ' + Math.round(n).toLocaleString('en-US');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
 const store = {get(k, d) { try { return JSON.parse(localStorage.getItem('mk_' + k)) ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem('mk_' + k, JSON.stringify(v)); } catch (e) {} }};
@@ -87,7 +87,7 @@ const product = id => {
       <div class="dl">${p.flags.includes('express') ? '<span class="exp"><svg class="ic"><use href="#i-bolt"/></svg>express</span>' : ''}<span>Get it by <b>${eta(p.flags.includes('express'))}</b> · ${gov}</span></div>
       <ul class="specs">${p.specs.map(s => `<li><svg class="ic"><use href="#i-check"/></svg>${s}</li>`).join('')}</ul>
       <div class="assure"><span><svg class="ic"><use href="#i-shield"/></svg>1-year official warranty</span><span><svg class="ic"><use href="#i-return"/></svg>14-day free returns</span><span><svg class="ic"><use href="#i-cash"/></svg>Cash on delivery</span></div>
-      <p class="sold">Sold by <b>Markaza</b> · ${(p.rev * 3).toLocaleString('en-US')}+ sold recently</p></div></div>
+      <p class="sold">Sold by <b>VoltMart</b> · ${(p.rev * 3).toLocaleString('en-US')}+ sold recently</p></div></div>
     <div class="sh-foot pd-foot"><div class="qty"><button data-pq="-1" aria-label="Less">−</button><b id="pq">1</b><button data-pq="1" aria-label="More">+</button></div><button class="btn btn-line" data-wish="${p.id}" aria-label="Wishlist"><svg class="ic"><use href="#i-heart"/></svg></button><button class="btn btn-g" id="pdAdd">Add to cart</button></div>`, 'prod', true);
   $$('[data-pq]', sheet).forEach(b => b.onclick = () => { qty = Math.max(1, Math.min(5, qty + +b.dataset.pq)); $('#pq').textContent = qty; });
   $('#pdAdd').onclick = () => { cart[id] = (cart[id] || 0) + qty; sync(); openCart(); };
