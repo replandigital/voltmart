@@ -196,3 +196,6 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 
 /* readable text contrast */
 .news p,.ft .logo small,.ft-in .logo small{color:#566074}
+/* phone: keep category links at full width and let the row scroll */
+.subnav>*{flex:none;white-space:nowrap}
+@media(max-width:720px){.subnav{overflow-x:auto;scrollbar-width:none}.subnav::-webkit-scrollbar{display:none}}
